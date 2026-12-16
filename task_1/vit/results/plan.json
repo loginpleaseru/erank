@@ -1,0 +1,27 @@
+{
+  "epochs": 40,
+  "batch_size": 256,
+  "probe_step_seconds_p80": 0.05205950001254678,
+  "full_epoch_seconds": 8.173341501969844,
+  "protocol": {
+    "sha256": "dc4904beb5a2170c5241859fe9c87d9b15ebd88262f14e55bff6b9392996b732",
+    "smoke": false,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "arch": "vit",
+    "cifar": [
+      "cifar10",
+      "cifar100"
+    ],
+    "rounds": 5,
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "torch": "2.12.1+cu130",
+    "amp": "torch.bfloat16",
+    "scratch_epochs": 40,
+    "gpu_duty": 0.45,
+    "cpu_threads": 2
+  }
+}

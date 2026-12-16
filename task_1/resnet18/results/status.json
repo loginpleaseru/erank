@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "arch": "resnet18",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 30,
+  "smoke": false,
+  "unique_jobs": 107,
+  "elapsed_experiments_seconds": 9114.7,
+  "wall_since_model_start_seconds": 9120.22,
+  "wall_since_suite_start_seconds": 9120.22
+}

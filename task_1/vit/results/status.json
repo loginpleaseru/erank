@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "arch": "vit",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 40,
+  "smoke": false,
+  "unique_jobs": 81,
+  "elapsed_experiments_seconds": 13950.68,
+  "elapsed_worker_seconds": 13954.63
+}
