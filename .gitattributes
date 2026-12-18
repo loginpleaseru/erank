@@ -1,0 +1,4 @@
+# The experiment plans and HTML reports identify these files by SHA-256.
+task_1/*/erank_final.py text eol=lf
+erank_full/*.ipynb text eol=lf
+task_1/*/*.ipynb text eol=lf

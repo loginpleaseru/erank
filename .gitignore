@@ -1,0 +1,11 @@
+# Local datasets, training outputs and checkpoints
+data/
+runs/
+erank_runs/
+*.pt
+*.pth
+
+# Local Python and Jupyter files
+.ipynb_checkpoints/
+__pycache__/
+.venv/
